@@ -1,0 +1,114 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Vincent Ochieng">
+    <meta name="description" content="Checkout page for a coffee application">
+    <title>Coffee Masters</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+  href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap"
+  rel="stylesheet"
+/>
+</head>
+<body>
+    <body>
+    <div class="page">
+        <header class="header">
+            <h1 class="header__title">Coffee Masters</h1>
+        </header>
+ 
+        <main class="checkout">
+ 
+                <div class="order">
+                    <div class="order__header">
+                        <h3 class="order__title">Coffee Masters</h3>
+                    </div>
+ 
+                    <div class="order__content">
+                        <div class="order__items">
+                            <h4 class="order__section-title">ITEMS</h4>
+                            
+                            <div class="order-item">
+                                <div class="order-item__details">
+                                    <span class="order-item__quantity">1x</span>
+                                    <span class="order-item__name">Cappuccino</span>
+                                </div>
+                                <span class="order-item__price">$3.25</span>
+                            </div>
+ 
+                            <div class="order-item">
+                                <div class="order-item__details">
+                                    <span class="order-item__quantity">1x</span>
+                                    <span class="order-item__name">Cappuccino</span>
+                                </div>
+                                <span class="order-item__price">$4.50</span>
+                            </div>
+ 
+                            <div class="order-item">
+                                <div class="order-item__details">
+                                    <span class="order-item__quantity">1x</span>
+                                    <span class="order-item__name">Espresso</span>
+                                </div>
+                                <span class="order-item__price">$2.25</span>
+                            </div>
+                        </div>
+ 
+                        <div class="order__form">
+                            <h4 class="order__section-title">NAME</h4>
+                            <div class="form-group">
+                                <label for="name" class="form-group__label">Name for order</label>
+                                <input 
+                                    type="text" 
+                                    id="name" 
+                                    class="form-group__input" 
+                                    placeholder="Hugh Jackman"
+                                >
+                            </div>
+ 
+                            <h4 class="order__section-title">PAYMENT</h4>
+                            <div class="form-group">
+                                <label for="email" class="form-group__label">Email</label>
+                                <input 
+                                    type="email" 
+                                    id="email" 
+                                    class="form-group__input" 
+                                    placeholder="hugh@email.com"
+                                >
+                            </div>
+ 
+                            <div class="form-group">
+                                <label for="card" class="form-group__label">Card Number</label>
+                                <input 
+                                    type="text" 
+                                    id="card" 
+                                    class="form-group__input" 
+                                    placeholder="1234 5678 9012 3456"
+                                >
+                            </div>
+                        </div>
+                    </div>
+ 
+                    <div class="order__summary">
+                        <div class="summary-line">
+                            <span class="summary-line__label">Subtotal</span>
+                            <span class="summary-line__value">$10.00</span>
+                        </div>
+                        <div class="summary-line">
+                            <span class="summary-line__label">Tax</span>
+                            <span class="summary-line__value">$0.97</span>
+                        </div>
+                        <div class="summary-line summary-line--total">
+                            <span class="summary-line__label">Total</span>
+                            <span class="summary-line__value">$10.97</span>
+                        </div>
+                    </div>
+ 
+                    <button class="order__button">Place order</button>
+                </div>
+ 
+        </main>
+ 
+        
+</body>
+</html>
